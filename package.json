@@ -1,0 +1,10 @@
+{
+    "type": "module",
+    "scripts": {
+        "start": "porf --module porf.ts"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "porffor": "^0.60.1"
+    }
+}
